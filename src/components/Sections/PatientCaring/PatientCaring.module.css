@@ -1,0 +1,204 @@
+.section {
+  background: #f5f9ff;
+  padding: 90px 0;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+}
+
+.topImageContainer {
+  width: 270px;
+  height: 270px;
+  overflow: hidden;
+  border-left: 4px solid #ffffff;
+  border-right: 4px solid #ffffff;
+  margin-left: 180px;
+}
+
+.bottomImageContainer {
+  position: absolute;
+  left: 80px;
+  bottom: 0;
+  width: 270px;
+  height: 270px;
+  overflow: hidden;
+  border-left: 4px solid #ffffff;
+  border-right: 4px solid #ffffff;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floatingCard {
+  position: absolute;
+  top: 75px;
+  left: -60px;
+  width: 268px;
+  height: 86px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0px 12px 35px rgba(31, 63, 122, 0.1);
+}
+
+.iconWrapper {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #2aa7ff;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardTitle {
+  font-family: Inter;
+  font-weight: 700 !important;
+  font-style: Bold !important;
+  font-size: 16px !important;
+  line-height: 27px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+.cardSubTitle {
+  font-family: Inter;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 14px !important;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #77829d;
+}
+
+.subTitle {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 16px !important;
+  line-height: 27px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #2aa7ff;
+}
+
+.title {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 48px !important;
+  line-height: 67px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+.highlight {
+  color: #2aa7ff;
+}
+
+.description {
+  font-family: Inter;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 17px !important;
+  line-height: 29px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #77829d;
+  width: 563px;
+  height: 110px;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.featureIcon {
+  color: #2aa7ff;
+  font-size: 20px !important;
+}
+
+.featureText {
+  font-family: Roboto;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 18px !important;
+  line-height: 27px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .imageWrapper {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .topImageContainer,
+  .bottomImageContainer {
+    position: static;
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    margin: 0;
+  }
+
+  .floatingCard {
+    position: static;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .title {
+    font-size: 30px !important;
+    
+  }
+
+  .description {
+    font-size: 14px !important;
+    width: 320px;
+    height: 140px;
+    text-align: justify;
+    margin-top: 10px !important;
+  }
+
+  .featureText {
+    font-size: 18px;
+  }
+}

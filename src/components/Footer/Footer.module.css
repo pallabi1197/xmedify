@@ -1,0 +1,184 @@
+/* ── FOOTER WRAPPER ── */
+.footer {
+  background-color: #1b3c74 !important;
+  color: #ffffff;
+  padding-top: 48px;
+}
+
+.container {
+  padding-left: 40px !important;
+  padding-right: 40px !important;
+}
+
+/* ── TOP GRID ── */
+.topGrid {
+  padding-bottom: 36px;
+  align-items: flex-start !important;
+  justify-content: space-between !important ;
+}
+
+/* ── BRAND COLUMN ── */
+.brandCol {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+}
+
+/* ── LOGO ── */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: auto;
+}
+
+.logoIconWrap {
+  width: 38px;
+  height: 38px;
+  background-color: #2f7de1;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logoIcon {
+  color: #ffffff !important;
+  font-size: 20px !important;
+}
+
+.logoText {
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: 0.3px;
+  line-height: 1 !important;
+}
+
+/* ── SOCIAL ICONS ── */
+.socialRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 60px;
+}
+
+.socialBtn {
+  width: 36px !important;
+  height: 36px !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.4) !important;
+  border-radius: 50% !important;
+  color: #2aa7ff !important;
+  transition: background 0.2s ease !important;
+  background-color: #fff !important;
+}
+
+.socialBtn:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* ── NAV LIST ── */
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  margin-bottom: 14px;
+}
+
+.navLink {
+  display: flex !important;
+  align-items: center;
+  gap: 4px;
+  color: #c5d8f5 !important;
+  font-size: 14.5px !important;
+  transition: color 0.2s ease;
+  text-decoration: none !important;
+}
+
+.navLink:hover {
+  color: #ffffff !important;
+}
+
+.chevron {
+  color: #fff !important;
+  font-size: 18px !important;
+  flex-shrink: 0;
+}
+
+/* ── DIVIDER ── */
+.divider {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  margin: 0 !important;
+}
+
+/* ── COPYRIGHT BAR ── */
+.bottomBar {
+  padding: 20px 0;
+}
+
+.copyright {
+  font-size: 13.5px !important;
+  color: #fff !important;
+}
+
+/* ── RESPONSIVE: TABLET ── */
+@media (max-width: 900px) {
+  .container {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .brandCol {
+    min-height: auto;
+    flex-direction: row !important;
+    align-items: center !important;
+  }
+
+  .socialRow {
+    margin-top: 0;
+  }
+}
+
+/* ── RESPONSIVE: MOBILE ── */
+@media (max-width: 600px) {
+  .footer {
+    padding-top: 32px;
+  }
+
+  .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .topGrid {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .brandCol {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 20px;
+  }
+
+  .socialRow {
+    margin-top: 0;
+  }
+
+  .hideOnMobile {
+    display: none !important;
+  }
+
+  .copyright {
+    font-size: 12.5px !important;
+    text-align: center;
+  }
+
+  .bottomBar {
+    text-align: center;
+  }
+}

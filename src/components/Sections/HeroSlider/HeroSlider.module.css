@@ -1,0 +1,178 @@
+.tagline {
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 31px !important;
+  line-height: 68px !important;
+  letter-spacing: 2% !important;
+  color: #102851 !important;
+}
+
+.heading {
+  font-family: Poppins;
+  font-weight: 700 !important;
+  font-style: Bold !important;
+  font-size: 50px !important;
+  line-height: 68px !important;
+  letter-spacing: 2% !important;
+  color: #102851 !important;
+}
+
+.subtext {
+  font-family: Poppins;
+  font-weight: 400 !important;
+  font-style: Regular !important;
+  font-size: 20px !important;
+  line-height: 32px !important;
+  letter-spacing: 2% !important;
+  color: #5c6169 !important;
+}
+
+.ctaBtn {
+  width: 177px !important;
+  height: 48px !important;
+  border-radius: 8px !important;
+  padding-top: 12px !important;
+  padding-right: 36px !important;
+  padding-bottom: 12px !important;
+  padding-left: 36px !important;
+  gap: 10px !important;
+  background: #2aa8ff !important;
+  margin-top: 20px !important;
+}
+
+.heroImageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.heroImageCircle {
+  width: 340px;
+  height: 340px;
+  border-radius: 50% 50% 0 0;
+  background: linear-gradient(180deg, #1976d2 0%, #42a5f5 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.heroImagePlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Search Card */
+.searchCard {
+  width: 1170px !important;
+  height: 429px !important;
+  border-radius: 15px !important;
+  background: #ffffff !important;
+  margin-top: -270px !important;
+  position: relative;
+  padding: 30px !important;
+  box-shadow: 6px 6px 35px 0px #1028511c;
+}
+
+.searchInput {
+  width: 285px !important;
+  border-radius: 8px !important;
+  background: #fafbfe !important;
+  border: 1px solid #f0f0f0 !important;
+  font-family: Poppins !important;
+  font-weight: 400 !important;
+  font-style: Regular !important;
+  font-size: 14px !important;
+  line-height: 100% !important;
+  letter-spacing: 2% !important;
+  color: #abb6c7 !important;
+}
+
+.searchBtn {
+  width: 121px !important;
+  height: 40px !important;
+  border-radius: 8px !important;
+  background: #2aa8ff !important;
+  font-family: Poppins !important;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 16px !important;
+  line-height: 100% !important;
+  letter-spacing: 2% !important;
+  color: #ffffff !important;
+}
+
+.quickLinks {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f4f8;
+}
+
+.quickLinksLabel {
+  font-family: Poppins !important;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 20px !important;
+  line-height: 100% !important;
+  letter-spacing: 2% !important;
+  color: #102851 !important;
+  text-align: center !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.quickLinksRow {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.quickLinkBox {
+  width: 203px !important;
+  height: 153px !important;
+  border-radius: 8px !important;
+  background: #fafbfe !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  color: #2aa8ff;
+}
+
+.quickLinkBox svg {
+  font-size: 60px !important;
+}
+.quickLinkLabel {
+  font-family: Poppins !important;
+  font-weight: 400 !important;
+  font-style: Regular !important;
+  font-size: 18px !important;
+  line-height: 100% !important;
+  letter-spacing: 2% !important;
+  text-align: center !important;
+  color: #abb6c7 !important;
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 30px !important;
+  }
+  .tagline {
+    font-size: 22px !important;
+  }
+
+  .subtext {
+    font-size: 18px !important;
+  }
+}
+
+.highlight {
+  color: #2aa8ff;
+}

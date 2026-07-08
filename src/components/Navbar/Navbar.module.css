@@ -1,0 +1,15 @@
+.navlink {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #102851;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+ a {text-decoration: none !important;
+  color:#102851 !important;}

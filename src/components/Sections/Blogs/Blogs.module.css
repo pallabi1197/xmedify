@@ -1,0 +1,143 @@
+.section {
+  background: #ffffff;
+  padding: 90px 0;
+}
+
+
+
+.subTitle {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 16px !important;
+  line-height: 27px !important;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #2aa7ff;
+}
+
+.title {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 48px !important;
+  line-height: 67px !important;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.card {
+  border: 1px solid #e9edf5;
+  border-radius: 8px !important;
+  overflow: hidden;
+  background: #fff;
+  transition: all 0.3s ease;
+  width: 340px !important;
+  height: 100% !important;
+  margin: auto;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.cardImage {
+  object-fit: cover;
+  width: 363px !important;
+  height: 294px !important;
+  border-radius: 8px;
+}
+
+.cardContent {
+  padding: 20px !important;
+}
+
+.metaInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.metaText {
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 17px !important;
+  line-height: 27px !important;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #77829d;
+}
+
+.separator {
+  color: #c4c4c4;
+}
+
+.cardTitle {
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 18px !important;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+.authorWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 30px;
+}
+
+.avatar {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.authorName {
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 17px !important;
+  line-height: 27px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #1b3c74;
+}
+
+@media (max-width: 900px) {
+
+  .section{padding: auto 0;}
+
+  .title {
+    font-size: 30px !important;
+    margin-bottom: 30px !important;
+  }
+
+  .metaText{font-size: 14px !important;}
+  .cardImage {
+    height: 220px;
+  }
+
+  .cardTitle {
+    font-size: 16px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .authorName {
+    font-size: 16px !important;
+  }
+}

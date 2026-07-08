@@ -1,0 +1,111 @@
+.section {
+  background: #f5f9ff;
+  padding: 80px 0;
+}
+
+.title {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 48px !important;
+  line-height: 67px !important;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #1b3c74;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background: #ffffff !important;
+  border-radius: 12px !important;
+  min-height: 180px;
+  width: 270px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(31, 63, 122, 0.08);
+}
+
+.iconWrapper {
+  color: #2aa7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.iconWrapper :global(.MuiSvgIcon-root) {
+  font-size: 80px;
+}
+
+.cardTitle {
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 18px !important;
+  line-height: 27px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #abb6c7;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.viewButton {
+  width: 147px;
+  height: 50px;
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 16px !important;
+  line-height: 100%;
+  letter-spacing: 2%;
+  background: #2aa8ff;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .title {
+    font-size: 30px !important;
+    margin-bottom: 30px !important;
+  }
+
+  .card {
+    min-height: 120px;
+  }
+
+  .iconWrapper :global(.MuiSvgIcon-root) {
+    font-size: 48px !important;
+  }
+
+  .cardTitle {
+    font-size: 16px !important;
+  }
+
+  .buttonWrapper {
+    margin-top: 32px;
+  }
+}

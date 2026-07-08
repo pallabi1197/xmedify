@@ -1,0 +1,156 @@
+.section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.title {
+font-family: Poppins;
+font-weight: 600 !important;
+font-style: SemiBold !important;
+font-size: 48px !important;
+line-height: 67px !important;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color:#1B3C74;
+}
+
+.customSwiper {
+  padding-bottom: 55px !important;
+  margin-top: 30px;
+}
+
+
+
+.card {
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.imageWrapper {
+  background: linear-gradient(180deg, #bfe4ff 0%, #6bbcff 100%);
+  border-radius: 200px 200px 0 0;
+  overflow: hidden;
+  height: 360px;
+box-shadow: 0px 15px 55px -10px #00000017;
+border: 8px solid #fff  ;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.name {
+font-family: Poppins;
+font-weight: 400 !important;
+font-style: Regular !important;
+font-size: 24px !important;
+line-height: 48px !important;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color:#1B3C74;
+}
+
+.speciality {
+font-family: Poppins;
+font-weight: 500 !important;
+font-style: Medium !important;
+font-size: 16px !important;
+line-height: 27px !important;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color: #2AA7FF;
+}
+
+/* Swiper Pagination */
+:global(.swiper-pagination) {
+  bottom: 0 !important;
+}
+
+:global(.swiper-pagination-bullet) {
+  width: 8px;
+  height: 8px;
+  background: #b6d7f6;
+  opacity: 1;
+  margin: 0 4px !important;
+}
+
+:global(.swiper-pagination-bullet-active) {
+  width: 12px;
+  height: 12px;
+  background: #2aa7ff;
+  border: 2px solid #d9efff;
+}
+
+/* Smooth animation */
+:global(.swiper-slide) {
+  transition: all 0.3s ease;
+}
+
+:global(.swiper-slide-active) {
+  transform: scale(1);
+}
+
+:global(.swiper-slide-prev),
+:global(.swiper-slide-next) {
+  transform: scale(0.98);
+}
+
+.customSwiper :global(.swiper-wrapper) {
+  transform: translate3d(0px, 0px, 0px) !important;
+}
+
+@media (max-width: 768px) {
+  .customSwiper :global(.swiper-wrapper) {
+    transform: translate3d(30px, 0, 0) !important;
+  }
+}
+
+
+
+@media (max-width: 1200px) {
+  .imageWrapper {
+    height: 320px;
+  }
+
+  .image {
+    max-width: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .title {
+    font-size: 30px !important;
+    margin-bottom: 30px !important;
+  }
+
+  .imageWrapper {
+    height: 300px;
+  }
+
+  .image {
+    max-width: 200px;
+  }
+
+  .name {
+    font-size: 16px !important;
+  }
+
+  .speciality {
+    font-size: 14px !important;
+  }
+}

@@ -1,0 +1,160 @@
+.section {
+  background: #f5f9ff;
+  padding: 90px 0;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobileImage {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+}
+
+.content {
+  max-width: 520px;
+}
+
+.heading {
+  font-family: Poppins;
+  font-weight: 600 !important;
+  font-style: SemiBold !important;
+  font-size: 48px !important;
+  line-height: 67px !important;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.highlight {
+  color: #2aa7ff;
+}
+
+.arrowWrapper {
+  margin: 12px 0;
+}
+
+.arrowIcon {
+  font-size: 64px !important;
+  color: #3aa3ff;
+  transform: rotate(45deg);
+}
+
+.subText {
+  font-family: Lato;
+  font-weight: 600 !important;
+  font-style: Bold !important;
+  font-size: 16px !important;
+  line-height: 24px !important;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #414146;
+}
+
+.formWrapper {
+  display: flex;
+  gap: 16px;
+  margin: 20px 0;
+  width: 600px;
+  height: 49px;
+  border-radius: 8px;
+  color: #fafbfe;
+  align-items: center;
+}
+
+.formWrapper :global(.MuiOutlinedInput-root) {
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.formWrapper :global(.MuiInputAdornment-root) {
+  color: #222;
+  font-weight: 600;
+}
+
+.smsButton {
+  width: 170px;
+  height: 50px;
+  border-radius: 8px;
+  background: #2aa8ff;
+  font-family: Poppins;
+  font-weight: 500 !important;
+  font-style: Medium !important;
+  font-size: 16px !important;
+  line-height: 100%;
+  letter-spacing: 2%;
+  color: #ffffff;
+}
+
+.storeButtons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.storeButton {
+  background: #2d2d35 !important;
+  color: #fff !important;
+  text-transform: none !important;
+  padding: 14px 28px !important;
+  border-radius: 10px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+.storeButton:hover {
+  background: #202027 !important;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .heading {
+    font-size: 36px !important;
+    text-align: center;
+  }
+
+  .content {
+    max-width: 100%;
+  }
+
+  .arrowWrapper {
+    display: none;
+  }
+
+  .subText {
+    text-align: center;
+  }
+
+  .formWrapper {
+    flex-direction: column;
+    width: 95%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 80px;
+  }
+
+  .smsButton {
+    width: 100%;
+  }
+
+  .storeButtons {
+    justify-content: center;
+  }
+
+  .mobileImage {
+    max-width: 340px;
+  }
+}
